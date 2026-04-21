@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "hex2dec"
+version = "0.1.0"
+description = "A simple hexadecimal to decimal converter"
+
+[project.scripts]
+hex2dec = "hex2dec.__main__:main"
